@@ -1,16 +1,53 @@
-## Hi there 👋
+<h1 align="center">Çağrı Yalçın</h1>
 
-<!--
-**cagri-yalcin/cagri-yalcin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=640&lines=Purple+team+trained+cybersecurity+practitioner;Web+application+security+%7C+SIEM+%7C+OSINT;I+build+security+tools+in+Python+and+C%23;Only+testing+what+I'm+authorized+to+test" alt="typing"/>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+<a href="https://www.linkedin.com/in/ibrahim-%C3%A7a%C4%9Fr%C4%B1-yal%C3%A7%C4%B1n-5571b5420/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.freelancer.com/u/cagriyalcin05"><img src="https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white"/></a>
+<a href="mailto:cagriyalcin05@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛡️ About me
+
+I'm a self-taught developer and a graduate of a **12-month, in-person Purple Team cybersecurity program** in Istanbul. I have worked on both sides of live red-vs-blue exercises: detecting and automatically blocking attackers with a Grafana/Loki SIEM on the blue team, and bypassing a host-header defence with HTTP/1.0 and request smuggling on the red team.
+
+I like turning security knowledge into small, honest tools: every finding comes with evidence, a reason and a fix.
+
+## 🚀 Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🔍 [**PhantomScan**](https://github.com/cagri-yalcin/phantomscan) | Scope-locked HTTP security configuration assessor for OWASP Juice Shop – evidence-backed findings, sealed evidence, 134 tests | Python |
+| 📡 [**CyberMAC**](https://github.com/cagri-yalcin/CyberMAC) | Cross-platform MAC address manager for Windows and Linux using native OS tools | Python |
+| 💬 [**CyberTalk**](https://github.com/cagri-yalcin/CyberTalk) | Communication platform with Firebase auth, profiles and Firestore security rules (in development) | React, Firebase |
+| 🛒 [**SiparisYonetimSistemi**](https://github.com/cagri-yalcin/SiparisYonetimSistemi) | Console order management app with OOP and JSON persistence | C#, .NET |
+
+## 🧰 Toolbox
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white"/>
+<img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white"/>
+<img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white"/>
+</p>
+
+## 📜 Certifications
+
+| Certificate | Issuer |
+|---|---|
+| Ethical Hacker | Cisco Networking Academy |
+| Endpoint Security | Cisco Networking Academy |
+| Introduction to Cybersecurity | Cisco Networking Academy |
+
+<p align="center"><sub>Istanbul · building, breaking and fixing things – responsibly</sub></p>
