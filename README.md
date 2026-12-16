@@ -22,6 +22,7 @@ I like turning security knowledge into small, honest tools: every finding comes 
 |---|---|---|
 | 🔍 [**PhantomScan**](https://github.com/cagri-yalcin/phantomscan) | Scope-locked HTTP security configuration assessor for OWASP Juice Shop – evidence-backed findings, sealed evidence, 134 tests | Python |
 | 🛡️ [**LogSentry**](https://github.com/cagri-yalcin/logsentry) | Finds SSH brute force, web scanners and injection attempts in Linux server logs – HTML/JSON reports with fail2ban & nginx fixes, 93 tests, zero dependencies | Python |
+| 🎣 [**PhishLens**](https://github.com/cagri-yalcin/phishlens) | Offline phishing triage for .eml files – SPF/DKIM/DMARC, look-alike links (incl. e-Devlet & Turkish banks), dangerous attachments, 0–100 risk score, defanged IOC export, 120 tests | Python |
 | 📡 [**CyberMAC**](https://github.com/cagri-yalcin/CyberMAC) | Cross-platform MAC address manager for Windows and Linux using native OS tools | Python |
 | 💬 [**CyberTalk**](https://github.com/cagri-yalcin/CyberTalk) | Communication platform with Firebase auth, profiles and Firestore security rules (in development) | React, Firebase |
 | 🛒 [**SiparisYonetimSistemi**](https://github.com/cagri-yalcin/SiparisYonetimSistemi) | Console order management app with OOP and JSON persistence | C#, .NET |
