@@ -25,6 +25,7 @@ I like turning security knowledge into small, honest tools: every finding comes 
 | 🎣 [**PhishLens**](https://github.com/cagri-yalcin/phishlens) | Offline phishing triage for .eml files – SPF/DKIM/DMARC, look-alike links (incl. e-Devlet & Turkish banks), dangerous attachments, 0–100 risk score, defanged IOC export, 120 tests | Python |
 | 📡 [**CyberMAC**](https://github.com/cagri-yalcin/CyberMAC) | Cross-platform MAC address manager for Windows and Linux using native OS tools | Python |
 | 💬 [**CyberTalk**](https://github.com/cagri-yalcin/CyberTalk) | Communication platform with Firebase auth, profiles and Firestore security rules (in development) | React, Firebase |
+| 👟 [**VANTÉ**](https://github.com/cagri-yalcin/vante) | Responsive sneaker store front-end with product catalogue, FAQ accordion and client-side form validation – [live demo](https://cagri-yalcin.github.io/vante/) | HTML, CSS, JS, Bootstrap 5 |
 | 🛒 [**SiparisYonetimSistemi**](https://github.com/cagri-yalcin/SiparisYonetimSistemi) | Console order management app with OOP and JSON persistence | C#, .NET |
 
 ## 🧰 Toolbox
