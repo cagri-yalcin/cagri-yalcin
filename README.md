@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/ibrahim-%C3%A7a%C4%9Fr%C4%B1-yal%C3%A7%C4%B1n-5571b5420/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/cagri-yalcin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.freelancer.com/u/cagriyalcin05"><img src="https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white"/></a>
 <a href="mailto:cagriyalcin05@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 </p>
