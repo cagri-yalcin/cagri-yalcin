@@ -20,7 +20,7 @@ I like turning security knowledge into small, honest tools: every finding comes 
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🔍 [**PhantomScan**](https://github.com/cagri-yalcin/phantomscan) | Scope-locked HTTP security configuration assessor for OWASP Juice Shop – evidence-backed findings, sealed evidence, 134 tests | Python |
+| 🔍 [**PhantomScan**](https://github.com/cagri-yalcin/phantomscan) | Scope-locked HTTP security configuration assessor for OWASP Juice Shop (Operation Phantom Challenge 001) – evidence-backed findings, sealed evidence, find → fix → verify diff, SARIF export, local control panel, 233 tests / 95% coverage | Python |
 | 🛡️ [**LogSentry**](https://github.com/cagri-yalcin/logsentry) | Finds SSH brute force, web scanners and injection attempts in Linux server logs – HTML/JSON reports with fail2ban & nginx fixes, 93 tests, zero dependencies | Python |
 | 🎣 [**PhishLens**](https://github.com/cagri-yalcin/phishlens) | Offline phishing triage for .eml files – SPF/DKIM/DMARC, look-alike links (incl. e-Devlet & Turkish banks), dangerous attachments, 0–100 risk score, defanged IOC export, 120 tests | Python |
 | 📡 [**CyberMAC**](https://github.com/cagri-yalcin/CyberMAC) | Cross-platform MAC address manager for Windows and Linux using native OS tools | Python |
