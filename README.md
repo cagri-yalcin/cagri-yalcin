@@ -21,6 +21,7 @@ I like turning security knowledge into small, honest tools: every finding comes 
 | Project | What it does | Stack |
 |---|---|---|
 | 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, 471 tests; every detection threshold measured | Python, FastAPI, SQLite |
+| 🧱 [**Rampart**](https://github.com/cagri-yalcin/rampart) | Read-only Windows security audit in one file – 33 checks with evidence, reason and fix; 27 of them broken, noticed and repaired on real Windows Server on every push | PowerShell |
 | 🪟 [**PEGlance**](https://github.com/cagri-yalcin/peglance) | Looks at Windows programs without running them – changed after signing, forged signer, hardening, packing; checked against LIEF, pefile and Windows itself on real files | C#, .NET 8 |
 | ✉️ [**HeaderTrail**](https://github.com/cagri-yalcin/headertrail) | Paste e-mail headers and see the route, where trust ends and what is proven about the sender – [open it in the browser](https://cagri-yalcin.github.io/headertrail/) | JavaScript |
 | 🧪 [**RuleProof**](https://github.com/cagri-yalcin/ruleproof) | Unit and mutation tests for Sigma detection rules – does the rule fire, and would your tests notice if it broke? | Python |
