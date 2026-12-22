@@ -20,7 +20,7 @@ I like turning security knowledge into small, honest tools: every finding comes 
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, 516 tests; every detection threshold measured | Python, FastAPI, SQLite |
+| 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, 555 tests; every detection threshold measured | Python, FastAPI, SQLite |
 | 🕳️ [**Burrow**](https://github.com/cagri-yalcin/burrow) | Finds data smuggled out inside DNS lookups (DNS tunnels) in a network capture – real iodine and dns2tcp tunnels are run and found on every push, reading checked against tshark | Rust |
 | 🚢 [**HullCheck**](https://github.com/cagri-yalcin/hullcheck) | Finds ways out of Docker containers and doors left open to them – 15 rules backed by 16 attacks that run on real Ubuntu on every push | Go |
 | 🧱 [**Rampart**](https://github.com/cagri-yalcin/rampart) | Read-only Windows security audit in one file – 33 checks with evidence, reason and fix; 27 of them broken, noticed and repaired on real Windows Server on every push | PowerShell |
