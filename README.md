@@ -20,6 +20,13 @@ I like turning security knowledge into small, honest tools: every finding comes 
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, 471 tests; every detection threshold measured | Python, FastAPI, SQLite |
+| 🪟 [**PEGlance**](https://github.com/cagri-yalcin/peglance) | Looks at Windows programs without running them – changed after signing, forged signer, hardening, packing; checked against LIEF, pefile and Windows itself on real files | C#, .NET 8 |
+| ✉️ [**HeaderTrail**](https://github.com/cagri-yalcin/headertrail) | Paste e-mail headers and see the route, where trust ends and what is proven about the sender – [open it in the browser](https://cagri-yalcin.github.io/headertrail/) | JavaScript |
+| 🧪 [**RuleProof**](https://github.com/cagri-yalcin/ruleproof) | Unit and mutation tests for Sigma detection rules – does the rule fire, and would your tests notice if it broke? | Python |
+| 📶 [**BeaconSpot**](https://github.com/cagri-yalcin/beaconspot) | Finds C2 beaconing in Zeek and other flow logs, with an explainable score for every pair | Python |
+| 🧬 [**IOCSift**](https://github.com/cagri-yalcin/iocsift) | Extracts indicators of compromise from reports, logs and e-mails – defang-aware, STIX 2.1 export | Python |
+| 🔑 [**LeakHound**](https://github.com/cagri-yalcin/leakhound) | Finds leaked credentials in code, git history and staged commits – masked output, SARIF, pre-commit hook, GitHub Action | Python |
 | 🔍 [**PhantomScan**](https://github.com/cagri-yalcin/phantomscan) | Scope-locked HTTP security configuration assessor for OWASP Juice Shop (Operation Phantom Challenge 001) – evidence-backed findings, sealed evidence, find → fix → verify diff, SARIF export, local control panel, 233 tests / 95% coverage | Python |
 | 🏰 [**Bastion**](https://github.com/cagri-yalcin/bastion) | Read-only Linux server hardening audit – reads SSH config like sshd does, 26 checks with evidence, score and a fully commented fix script; Docker before/after demo (34 → 96), zero dependencies | Python |
 | 🔎 [**WinHunt**](https://github.com/cagri-yalcin/winhunt) | Threat hunting in Windows event logs – brute force, spraying, new admins, encoded PowerShell, log wiping, LSASS access; ATT&CK-mapped, tested live on a real Windows VM in CI | Python |
