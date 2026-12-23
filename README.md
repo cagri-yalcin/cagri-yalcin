@@ -20,7 +20,8 @@ I like turning security knowledge into small, honest tools: every finding comes 
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, metrics and alerts, 601 tests; every detection threshold measured | Python, FastAPI, SQLite / PostgreSQL |
+| 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, metrics, tamper-evident audit log, 643 tests; every detection threshold measured | Python, FastAPI, SQLite / PostgreSQL |
+| 🗄️ [**BackupProof**](https://github.com/cagri-yalcin/backupproof) | Reads a backup back and says whether it could be restored – cut-off archives, unfinished database dumps, copies made after ransomware; loads PostgreSQL dumps into an empty database as proof | Python |
 | 🛡️ [**CIWarden**](https://github.com/cagri-yalcin/ciwarden) | Finds security holes in GitHub Actions workflows and says who can use them and how to fix them – 12 rules, compared with zizmor on 1,646 files of 66 public projects | TypeScript |
 | 🕳️ [**Burrow**](https://github.com/cagri-yalcin/burrow) | Finds data smuggled out inside DNS lookups (DNS tunnels) in a network capture – real iodine and dns2tcp tunnels are run and found on every push, reading checked against tshark | Rust |
 | 🚢 [**HullCheck**](https://github.com/cagri-yalcin/hullcheck) | Finds ways out of Docker containers and doors left open to them – 15 rules backed by 16 attacks that run on real Ubuntu on every push | Go |
