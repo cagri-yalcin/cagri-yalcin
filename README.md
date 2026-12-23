@@ -39,7 +39,7 @@ I like turning security knowledge into small, honest tools: every finding comes 
 | 📡 [**CyberMAC**](https://github.com/cagri-yalcin/CyberMAC) | Cross-platform MAC address manager for Windows and Linux using native OS tools | Python |
 | 💬 [**CyberTalk**](https://github.com/cagri-yalcin/CyberTalk) | Real-time messaging with replies, attachments, editing, read receipts and Firestore security rules (in development) | React, Firebase |
 | 👟 [**VANTÉ**](https://github.com/cagri-yalcin/vante) | Responsive sneaker store front-end with a working cart, product filter and form validation – [live demo](https://cagri-yalcin.github.io/vante/) | HTML, CSS, JS, Bootstrap 5 |
-| 🛒 [**Order Management System**](https://github.com/cagri-yalcin/SiparisYonetimSistemi) | Console order management app with OOP and JSON persistence | C#, .NET |
+| 🛒 [**Order Management System**](https://github.com/cagri-yalcin/OrderManagementSystem) | Console order management app with OOP and JSON persistence | C#, .NET |
 
 ## 🧰 Toolbox
 
