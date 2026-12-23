@@ -20,7 +20,7 @@ I like turning security knowledge into small, honest tools: every finding comes 
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, 590 tests; every detection threshold measured | Python, FastAPI, SQLite / PostgreSQL |
+| 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, metrics and alerts, 601 tests; every detection threshold measured | Python, FastAPI, SQLite / PostgreSQL |
 | 🛡️ [**CIWarden**](https://github.com/cagri-yalcin/ciwarden) | Finds security holes in GitHub Actions workflows and says who can use them and how to fix them – 12 rules, compared with zizmor on 1,646 files of 66 public projects | TypeScript |
 | 🕳️ [**Burrow**](https://github.com/cagri-yalcin/burrow) | Finds data smuggled out inside DNS lookups (DNS tunnels) in a network capture – real iodine and dns2tcp tunnels are run and found on every push, reading checked against tshark | Rust |
 | 🚢 [**HullCheck**](https://github.com/cagri-yalcin/hullcheck) | Finds ways out of Docker containers and doors left open to them – 15 rules backed by 16 attacks that run on real Ubuntu on every push | Go |
@@ -37,9 +37,9 @@ I like turning security knowledge into small, honest tools: every finding comes 
 | 🛡️ [**LogSentry**](https://github.com/cagri-yalcin/logsentry) | Finds SSH brute force, web scanners and injection attempts in Linux server logs – HTML/JSON reports with fail2ban & nginx fixes, 93 tests, zero dependencies | Python |
 | 🎣 [**PhishLens**](https://github.com/cagri-yalcin/phishlens) | Offline phishing triage for .eml files – SPF/DKIM/DMARC, look-alike links (incl. e-Devlet & Turkish banks), dangerous attachments, 0–100 risk score, defanged IOC export, 120 tests | Python |
 | 📡 [**CyberMAC**](https://github.com/cagri-yalcin/CyberMAC) | Cross-platform MAC address manager for Windows and Linux using native OS tools | Python |
-| 💬 [**CyberTalk**](https://github.com/cagri-yalcin/CyberTalk) | Communication platform with Firebase auth, profiles and Firestore security rules (in development) | React, Firebase |
-| 👟 [**VANTÉ**](https://github.com/cagri-yalcin/vante) | Responsive sneaker store front-end with product catalogue, FAQ accordion and client-side form validation – [live demo](https://cagri-yalcin.github.io/vante/) | HTML, CSS, JS, Bootstrap 5 |
-| 🛒 [**SiparisYonetimSistemi**](https://github.com/cagri-yalcin/SiparisYonetimSistemi) | Console order management app with OOP and JSON persistence | C#, .NET |
+| 💬 [**CyberTalk**](https://github.com/cagri-yalcin/CyberTalk) | Real-time messaging with replies, attachments, editing, read receipts and Firestore security rules (in development) | React, Firebase |
+| 👟 [**VANTÉ**](https://github.com/cagri-yalcin/vante) | Responsive sneaker store front-end with a working cart, product filter and form validation – [live demo](https://cagri-yalcin.github.io/vante/) | HTML, CSS, JS, Bootstrap 5 |
+| 🛒 [**Order Management System**](https://github.com/cagri-yalcin/SiparisYonetimSistemi) | Console order management app with OOP and JSON persistence | C#, .NET |
 
 ## 🧰 Toolbox
 
