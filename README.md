@@ -20,7 +20,8 @@ I like turning security knowledge into small, honest tools: every finding comes 
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, metrics, tamper-evident audit log, 643 tests; every detection threshold measured | Python, FastAPI, SQLite / PostgreSQL |
+| 🧠 [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core) | Security event analysis platform (Operation Phantom Challenge 002, in development) – graph correlation, risk scores that show their reasons, REST API, panel, metrics, tamper-evident audit log, detection rules without code, 710 tests; every detection threshold measured | Python, FastAPI, SQLite / PostgreSQL |
+| 🧱 [**CSPeek**](https://github.com/cagri-yalcin/cspeek) | Paste a Content-Security-Policy and see which of 16 attacks still get through – every answer compared with a real Chromium on random policies; [open it in the browser](https://cagri-yalcin.github.io/cspeek/) | JavaScript |
 | 🗄️ [**BackupProof**](https://github.com/cagri-yalcin/backupproof) | Reads a backup back and says whether it could be restored – cut-off archives, unfinished database dumps, copies made after ransomware; loads PostgreSQL dumps into an empty database as proof | Python |
 | 🛡️ [**CIWarden**](https://github.com/cagri-yalcin/ciwarden) | Finds security holes in GitHub Actions workflows and says who can use them and how to fix them – 12 rules, compared with zizmor on 1,646 files of 66 public projects | TypeScript |
 | 🕳️ [**Burrow**](https://github.com/cagri-yalcin/burrow) | Finds data smuggled out inside DNS lookups (DNS tunnels) in a network capture – real iodine and dns2tcp tunnels are run and found on every push, reading checked against tshark | Rust |
