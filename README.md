@@ -3,6 +3,7 @@
 <p align="center"><b>Purple team trained · web security, detection, hardening · Istanbul</b></p>
 
 <p align="center">
+<a href="https://cagri-yalcin.github.io/"><img alt="Home page" src="https://img.shields.io/badge/Home_page-4A5414?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/cagri-yalcin/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.freelancer.com/u/cagriyalcin05"><img alt="Freelancer" src="https://img.shields.io/badge/Freelancer-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white"/></a>
 <a href="mailto:cagriyalcin05@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
@@ -11,6 +12,8 @@
 I completed a **12-month, in-person purple team program** in Istanbul and worked on both sides of live red-vs-blue exercises. On the blue team I detected attackers with a Grafana/Loki SIEM and blocked them automatically. On the red team I got past a host-header defence with HTTP/1.0 and request smuggling.
 
 I build open source security tools. They show evidence for what they say, and each README names what the tool cannot do.
+
+**[Eight real settings. What do they do?](https://cagri-yalcin.github.io/)** Guess first, then see what was measured. All my projects are there, too.
 
 ## Start here
 
