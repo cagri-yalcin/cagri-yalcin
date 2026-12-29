@@ -44,7 +44,7 @@ Grouped by what they are for. Click a group to open it.
 </details>
 
 <details>
-<summary><b>Hardening and audits</b> (11): servers, containers, pipelines, databases</summary>
+<summary><b>Hardening and audits</b> (12): servers, containers, pipelines, databases</summary>
 
 | Project | What it does | Built with | |
 |---|---|---|---|
@@ -59,6 +59,7 @@ Grouped by what they are for. Click a group to open it.
 | [**StillOpen**](https://github.com/cagri-yalcin/stillopen) | Is password login over SSH really off? Reads the settings the way sshd does | JavaScript | [try it](https://cagri-yalcin.github.io/stillopen/) |
 | [**PastTheWall**](https://github.com/cagri-yalcin/pastthewall) | Docker ports that go past your firewall | JavaScript | [try it](https://cagri-yalcin.github.io/pastthewall/) |
 | [**NotLocked**](https://github.com/cagri-yalcin/notlocked) | Who can delete a read-only file on Linux | JavaScript | [try it](https://cagri-yalcin.github.io/notlocked/) |
+| [**Overruled**](https://github.com/cagri-yalcin/overruled) | Line 6 of a sudoers file forbids it, line 9 allows it again. Which line decides? | JavaScript | [try it](https://cagri-yalcin.github.io/overruled/) |
 
 </details>
 
