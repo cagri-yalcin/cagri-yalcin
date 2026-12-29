@@ -79,10 +79,11 @@ Grouped by what they are for. Click a group to open it.
 </details>
 
 <details>
-<summary><b>Same input, different answer</b> (11): where programs disagree, measured on the real ones</summary>
+<summary><b>Same input, different answer</b> (12): where programs disagree, measured on the real ones</summary>
 
 | Project | What it does | Built with | |
 |---|---|---|---|
+| [**ReadsFalse**](https://github.com/cagri-yalcin/readsfalse) | Write `NO` for Norway into a YAML file, and some programs read `false` | JavaScript | [try it](https://cagri-yalcin.github.io/readsfalse/) |
 | [**NotPinned**](https://github.com/cagri-yalcin/notpinned) | `1.2.3` is one version for npm and everything below 2 for Cargo | JavaScript | [try it](https://cagri-yalcin.github.io/notpinned/) |
 | [**WalksOut**](https://github.com/cagri-yalcin/walksout) | Join a folder and a file name, and the folder is gone | JavaScript | [try it](https://cagri-yalcin.github.io/walksout/) |
 | [**LooksEqual**](https://github.com/cagri-yalcin/looksequal) | MySQL takes the number 9 for the token `9f3a` | JavaScript | [try it](https://cagri-yalcin.github.io/looksequal/) |
