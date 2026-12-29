@@ -28,7 +28,7 @@ I build open source security tools. They show evidence for what they say, and ea
 Grouped by what they are for. Click a group to open it.
 
 <details>
-<summary><b>Hunting and detection</b> (7): logs, network traffic, e-mail, files</summary>
+<summary><b>Hunting and detection</b> (8): logs, network traffic, e-mail, files</summary>
 
 | Project | What it does | Built with | |
 |---|---|---|---|
@@ -39,6 +39,7 @@ Grouped by what they are for. Click a group to open it.
 | [**IOCSift**](https://github.com/cagri-yalcin/iocsift) | Indicators of compromise out of reports, logs and e-mails, with STIX 2.1 export | Python |  |
 | [**HeaderTrail**](https://github.com/cagri-yalcin/headertrail) | Where an e-mail really came from, and what is proven about its sender | JavaScript | [try it](https://cagri-yalcin.github.io/headertrail/) |
 | [**PEGlance**](https://github.com/cagri-yalcin/peglance) | Windows programs without running them: forged signers, packing, changes after signing | C# |  |
+| [**GoneByThen**](https://github.com/cagri-yalcin/gonebythen) | How far back do your logs go? Reads logrotate settings and names the logs that are gone when a break-in is noticed | JavaScript | [try it](https://cagri-yalcin.github.io/gonebythen/) |
 
 </details>
 
