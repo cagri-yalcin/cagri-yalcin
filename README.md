@@ -62,10 +62,11 @@ Grouped by what they are for. Click a group to open it.
 </details>
 
 <details>
-<summary><b>Web security, in the browser</b> (9): paste your own setting and see what it does</summary>
+<summary><b>Web security, in the browser</b> (10): paste your own setting and see what it does</summary>
 
 | Project | What it does | Built with | |
 |---|---|---|---|
+| [**SaysWho**](https://github.com/cagri-yalcin/sayswho) | Does your program believe the address that a visitor types into `X-Forwarded-For`? | JavaScript | [try it](https://cagri-yalcin.github.io/sayswho/) |
 | [**CSPeek**](https://github.com/cagri-yalcin/cspeek) | Which of 16 attacks a Content-Security-Policy still lets through | JavaScript | [try it](https://cagri-yalcin.github.io/cspeek/) |
 | [**StillSent**](https://github.com/cagri-yalcin/stillsent) | CORS shows an error. Did the request arrive anyway? | JavaScript | [try it](https://cagri-yalcin.github.io/stillsent/) |
 | [**StillCached**](https://github.com/cagri-yalcin/stillcached) | Does the cache hand Ann's account page to Ben? | JavaScript | [try it](https://cagri-yalcin.github.io/stillcached/) |
