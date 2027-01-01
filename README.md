@@ -86,7 +86,7 @@ Grouped by what they are for. Click a group to open it.
 </details>
 
 <details>
-<summary><b>Same input, different answer</b> (13): where programs disagree, measured on the real ones</summary>
+<summary><b>Same input, different answer</b> (14): where programs disagree, measured on the real ones</summary>
 
 | Project | What it does | Built with | |
 |---|---|---|---|
@@ -103,6 +103,7 @@ Grouped by what they are for. Click a group to open it.
 | [**OneCentOff**](https://github.com/cagri-yalcin/onecentoff) | The shop says 2.68, the invoice says 2.67 | JavaScript | [try it](https://cagri-yalcin.github.io/onecentoff/) |
 | [**SkipsFebruary**](https://github.com/cagri-yalcin/skipsfebruary) | One month after January 31, in twenty ways | JavaScript | [try it](https://cagri-yalcin.github.io/skipsfebruary/) |
 | [**EightOrTen**](https://github.com/cagri-yalcin/eightorten) | `010.0.0.1` is 8.0.0.1 for ping and 10.0.0.1 for nginx | JavaScript | [try it](https://cagri-yalcin.github.io/eightorten/) |
+| [**WrongYear**](https://github.com/cagri-yalcin/wrongyear) | December 31, 2026 is written as 2027. What ten programs make of a date pattern | JavaScript | [try it](https://cagri-yalcin.github.io/wrongyear/) |
 
 </details>
 
