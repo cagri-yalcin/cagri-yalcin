@@ -19,7 +19,7 @@ I build open source security tools. They show evidence for what they say, and ea
 
 | Project | What it does | Checked how |
 |---|---|---|
-| [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core)<br>Python, FastAPI, SQLite / PostgreSQL | Security event analysis platform: graph correlation, risk scores that show their reasons, REST API, tamper-evident audit log. In development. | 783 tests, every detection threshold measured |
+| [**Phantom Core**](https://github.com/cagri-yalcin/phantom-core)<br>Python, FastAPI, SQLite / PostgreSQL | Security event analysis platform: graph correlation, risk scores that show their reasons, REST API, tamper-evident audit log. | 784 tests, every detection threshold measured |
 | [**Bastion**](https://github.com/cagri-yalcin/bastion)<br>Python | Linux server hardening audit. Reads the SSH settings the way sshd does and writes a commented fix script. | Weak demo server: score 34, after the fixes 96 |
 | [**WinHunt**](https://github.com/cagri-yalcin/winhunt)<br>Python | Threat hunting in Windows event logs: brute force, new admins, encoded PowerShell, log wiping. Mapped to ATT&CK. | Tested live on a Windows VM on every push |
 | [**PhishLens**](https://github.com/cagri-yalcin/phishlens)<br>Python | Offline triage of suspicious e-mails: sender checks, look-alike links, dangerous attachments, risk score, IOC export. | 120 tests, no dependencies |
